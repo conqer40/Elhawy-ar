@@ -1,0 +1,8 @@
+{
+  "name": "ARabic Alphabets",
+  "description": "An augmented reality educational game for children to learn the Arabic alphabet. Point your camera at the printed letter cards to see animals come to life with sounds and fun facts.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
